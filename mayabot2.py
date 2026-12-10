@@ -17,7 +17,7 @@ import io
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 # Bot Configuration
-BOT_TOKEN = "8651221519:AAGcd-KsxO4PCSoLyjVFF8PVghwNQ8ybBoU"
+BOT_TOKEN = "9058854836:AAHzLK9Wbp5AF_IFyh3vZNiW43XVmEIRNrQ"
 ADMIN_ID = 8477912295
 CHANNEL_ID = -1005685211699
 
